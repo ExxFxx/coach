@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <title>Artikulationscoach</title>
+  <meta name="description" content="Tägliches 9-Minuten-Training für klares, ruhiges und spontanes Sprechen.">
+  <meta name="theme-color" content="#0d6e63">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Coach">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#view">Zum Inhalt</a>
+  <main id="view" tabindex="-1" aria-live="off"></main>
+  <nav id="nav" aria-label="Hauptmenü">
+    <a href="#/heute" data-r="heute"><span class="ni" aria-hidden="true">●</span>Heute</a>
+    <a href="#/fortschritt" data-r="fortschritt"><span class="ni" aria-hidden="true">▲</span>Fortschritt</a>
+    <a href="#/rueckblick" data-r="rueckblick"><span class="ni" aria-hidden="true">■</span>Rückblick</a>
+    <a href="#/info" data-r="info"><span class="ni" aria-hidden="true">?</span>Info</a>
+    <a href="#/einstellungen" data-r="einstellungen"><span class="ni" aria-hidden="true">⚙</span>Mehr</a>
+  </nav>
+  <div id="modal" hidden></div>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p style="padding:1rem">Diese App braucht JavaScript.</p></noscript>
+  <script src="js/data.js"></script>
+  <script src="js/util.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/session.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>
